@@ -105,11 +105,12 @@ const WhatIDo = () => {
                 <div className="what-tags">Express.js</div>
                 <div className="what-tags">PHP</div>
                 <div className="what-tags">MySql</div>
+                <div className="what-tags">GSAP</div>
               </div>
               <div className="what-arrow"></div>
             </div>
           </div>
-          <div
+          {/* <div
             className="what-content what-noTouch"
             ref={(el) => setRef(el, 1)}
           >
@@ -147,7 +148,7 @@ const WhatIDo = () => {
               </div>
               <div className="what-arrow"></div>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
     </div>

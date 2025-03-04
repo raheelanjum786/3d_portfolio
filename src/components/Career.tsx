@@ -15,10 +15,10 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Internship</h4>
+                <h5>Lofty Logix</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2023-2024</h3>
             </div>
             <p>
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
@@ -29,10 +29,10 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Associate Software Engineer</h4>
+                <h5>Lofty Logix</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2024-2025</h3>
             </div>
             <p>
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
@@ -43,8 +43,8 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Associate Software Engineer</h4>
+                <h5>Cache Logic</h5>
               </div>
               <h3>NOW</h3>
             </div>

@@ -6,6 +6,51 @@ import { useGSAP } from "@gsap/react";
 
 gsap.registerPlugin(useGSAP);
 
+const projects = [
+  {
+    id: 1,
+    title: "BuildWare",
+    stack: "Full Stack PHP",
+    tools: "Javascript, Laravel, PHP, MySQL",
+    image: "/images/Buildware.png",
+  },
+  {
+    id: 2,
+    title: "Cravy",
+    stack: "MERN",
+    tools: "React, Node.js, Express, MongoDB, ThreeJs, GSAP",
+    image: "/images/Cravy.png",
+  },
+  {
+    id: 3,
+    title: "ShareWellNow",
+    stack: "MERN & NextJS",
+    tools: "React, NextJs, Express, MySql",
+    image: "/images/Sharewell.png",
+  },
+  {
+    id: 4,
+    title: "Lahore.online",
+    stack: "MERN",
+    tools: "React, Node.js, Express, PHP, Bootstrap, MySQL",
+    image: "/images/LahoreOnline.png",
+  },
+  {
+    id: 5,
+    title: "Lofty Logix",
+    stack: "MERN",
+    tools: "React, Node.js",
+    image: "/images/Lofty.png",
+  },
+  {
+    id: 6,
+    title: "Carer Finder",
+    stack: "MERN",
+    tools: "React, Node.js, ExpressJS, MySQL",
+    image: "/images/CarerFinder.png",
+  }
+];
+
 const Work = () => {
   useGSAP(() => {
     let translateX: number = 0;
@@ -48,21 +93,20 @@ const Work = () => {
           My <span>Work</span>
         </h2>
         <div className="work-flex">
-          {[...Array(6)].map((_value, index) => (
-            <div className="work-box" key={index}>
+          {projects.map((project, index) => (
+            <div className="work-box" key={project.id}>
               <div className="work-info">
                 <div className="work-title">
-                  <h3>0{index + 1}</h3>
-
+                  <h3>{index + 1}</h3>
                   <div>
-                    <h4>Project Name</h4>
-                    <p>Category</p>
+                    <h4>{project.title}</h4>
+                    <p>{project.stack}</p>
                   </div>
                 </div>
                 <h4>Tools and features</h4>
-                <p>Javascript, TypeScript, React, Threejs</p>
+                <p>{project.tools}</p>
               </div>
-              <WorkImage image="/images/placeholder.webp" alt="" />
+              <WorkImage image={project.image} alt={project.title} />
             </div>
           ))}
         </div>

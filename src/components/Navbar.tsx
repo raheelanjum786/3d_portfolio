@@ -42,15 +42,15 @@ const Navbar = () => {
   return (
     <>
       <div className="header">
-        <a href="/#" className="navbar-title" data-cursor="disable">
-          Logo
+        <a href="/" className="navbar-title" data-cursor="disable">
+          <img src="/images/logoMain.png" alt="Logo" height={50} />
         </a>
         <a
           href="mailto:example@mail.com"
           className="navbar-connect"
           data-cursor="disable"
         >
-          example@mail.com
+          raheelanjum255@gmail.com
         </a>
         <ul>
           <li>
